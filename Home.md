@@ -13,8 +13,12 @@
 
 现阶段，知识产权产业公链开发者社区正积极治理维护产业公链生态，为知识产区行业提供优质的服务作出努力。未来，我们欢迎更多高校、机构和企业能够加入我们，成为知识产权产业公链的节点。上链节点将通过产业公链上的生态建设，提升品牌影响力，并最终促进整个行业积极健康的发展。
 
-[节点申请流程](https://github.com/IPIPChain/ipipchain/wiki/%E8%8A%82%E7%82%B9%E7%94%B3%E8%AF%B7%E6%B5%81%E7%A8%8B)
 
-[IPIPChain接入指南](https://github.com/IPIPChain/IPIPChain-Testnet)
 
-[社区治理](https://github.com/IPIPChain/ipipchain/wiki/%E7%A4%BE%E5%8C%BA%E6%B2%BB%E7%90%86)
+## 资源
+1. [节点申请流程](https://github.com/IPIPChain/ipipchain/wiki/%E8%8A%82%E7%82%B9%E7%94%B3%E8%AF%B7%E6%B5%81%E7%A8%8B)
+1. [IPIPChain接入指南](https://github.com/IPIPChain/IPIPChain-Testnet)
+1. [社区治理](https://github.com/IPIPChain/ipipchain/wiki/%E7%A4%BE%E5%8C%BA%E6%B2%BB%E7%90%86)
+
+<a name="gettingstarted"></a>
+## 入门
